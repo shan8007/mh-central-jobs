@@ -1,7 +1,39 @@
 {
-  "last_synced": "2026-12-03T16:43:17.877079+00:00",
-  "total_jobs": 2716,
+  "last_synced": "2026-12-04T03:25:38.462976+00:00",
+  "total_jobs": 2718,
   "jobs": [
+    {
+      "id": "0910541a0eac",
+      "job_title": "VIT Faculty Recruitment 2026 – Apply Online",
+      "department": "Vidyalankar Institute of Technology (approved by AICTE, DTE Maharashtra State and affiliated to University of Mumbai)",
+      "qualification": "",
+      "category": "Teaching",
+      "last_date": "15 December 2026",
+      "post": "Faculty Positions",
+      "location": "Maharashtra",
+      "official_website": "",
+      "apply_link": "",
+      "pdf_link": "https://vit.edu.in/wp-content/uploads/2026/12/VIT-Faculty-Opportunities-Poster-9.pdf",
+      "source_url": "https://www.freejobalert.com/articles/vit-faculty-recruitment-2026-3087440",
+      "state_tag": "Maharashtra",
+      "scraped_at": "2026-12-04T03:25:37.337162+00:00"
+    },
+    {
+      "id": "73410b74d071",
+      "job_title": "AIESL Recruitment 2026 – Apply Online for 60 Junior Aviation Technician Posts",
+      "department": "AI Engineering Services Limited (AIESL), New Delhi, Delhi",
+      "qualification": "10+2 (Physics, Chemistry, Maths) + ITI in relevant trade, OR diploma in engineering (Aeronautical/Mech for B1; Electrical/Electronic/Instrumentation for B2), OR basic aircraft maintenance training approved by DGCA under rule 133B; Sheet metal: ITI in concerned trade. Experience as per post.",
+      "category": "Engineering",
+      "last_date": "18 December 2026",
+      "post": "Junior Aviation Technician (B1 stream), Junior Aviation Technician (B2 stream), Junior Aviation Technician – Ancillary Trade Sheet metal",
+      "location": "Maharashtra",
+      "official_website": "https://aiesl.in",
+      "apply_link": "https://forms.gle/zkb9PzD7Lf56Eipt7",
+      "pdf_link": "https://aiesl.in/public/storage/careers/documents/1796303332_6b1169e465dd5.pdf",
+      "source_url": "https://www.freejobalert.com/articles/aiesl-recruitment-2026-junior-aviation-technician-3087450",
+      "state_tag": "Maharashtra",
+      "scraped_at": "2026-12-04T03:25:36.236261+00:00"
+    },
     {
       "id": "2180a53ce683",
       "job_title": "Embassy of India Marketing Assistant (Commercial wing) Recruitment 2026 – Apply Online",
