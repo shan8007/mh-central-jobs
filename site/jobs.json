@@ -1,7 +1,39 @@
 {
-  "last_synced": "2026-12-14T00:01:32.602116+00:00",
-  "total_jobs": 2999,
+  "last_synced": "2026-12-14T05:10:07.735987+00:00",
+  "total_jobs": 3001,
   "jobs": [
+    {
+      "id": "e524c0f55246",
+      "job_title": "TGPSC AEE Civil Provisional Selection List 2026 Out - Download Selected Candidates & Marks PDF",
+      "department": "",
+      "qualification": "",
+      "category": "General",
+      "last_date": "",
+      "post": "Assistant Executive Engineer (Civil) in Transport, Roads & Buildings Department",
+      "location": "Maharashtra",
+      "official_website": "https://www.tspsc.gov.in",
+      "apply_link": "https://www.tspsc.gov.in",
+      "pdf_link": "",
+      "source_url": "https://www.freejobalert.com/articles/tgpsc-aee-civil-assistant-executive-engineer-provisional-selection-list-2026-3090114",
+      "state_tag": "Maharashtra",
+      "scraped_at": "2026-12-14T05:10:06.571981+00:00"
+    },
+    {
+      "id": "21c97a174d16",
+      "job_title": "IBPS CRP-SPL-XVI Interview Call Letter 2026 Out - Download Interview Admit Card at ibps.in",
+      "department": "",
+      "qualification": "",
+      "category": "Banking",
+      "last_date": "",
+      "post": "",
+      "location": "Maharashtra",
+      "official_website": "https://www.ibps.in/",
+      "apply_link": "https://www.ibps.in/",
+      "pdf_link": "",
+      "source_url": "https://www.freejobalert.com/articles/ibps-crp-spl-xvi-ibps-so-interview-call-letter-2026-3090113",
+      "state_tag": "Maharashtra",
+      "scraped_at": "2026-12-14T05:10:05.416667+00:00"
+    },
     {
       "id": "4660df1be6e2",
       "job_title": "Balmer Lawrie Senior Associate Recruitment 2026 – Apply Online",
