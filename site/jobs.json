@@ -1,7 +1,23 @@
 {
-  "last_synced": "2026-12-20T08:32:51.611378+00:00",
-  "total_jobs": 3310,
+  "last_synced": "2026-12-20T14:44:38.327699+00:00",
+  "total_jobs": 3311,
   "jobs": [
+    {
+      "id": "daa839676fcb",
+      "job_title": "SDO Ambajogai Revenue Servant Recruitment 2026 – Apply Online for 9 Posts",
+      "department": "Sub-Divisional Officer Office, Ambajogai (SDO Ambajogai), Maharashtra",
+      "qualification": "4th standard pass and able to read and write Marathi; must be a resident of the taluka",
+      "category": "General",
+      "last_date": "31 December 2026",
+      "post": "Revenue Servant (Kotwal)",
+      "location": "Maharashtra",
+      "official_website": "https://kotwalb.recruitonline.in",
+      "apply_link": "https://kotwalb.recruitonline.in",
+      "pdf_link": "https://cdn.s3waas.gov.in/s353c3bce66e43be4f209556518c2fcb54/uploads/2026/12/17977565586105.pdf",
+      "source_url": "https://www.freejobalert.com/articles/sdo-ambajogai-revenue-servant-kotwal-recruitment-2026-3092366",
+      "state_tag": "Maharashtra",
+      "scraped_at": "2026-12-20T14:44:37.191019+00:00"
+    },
     {
       "id": "ca3e4863fbac",
       "job_title": "LHMC Recruitment 2026 – Apply Offline for 183 Senior Resident Posts",
