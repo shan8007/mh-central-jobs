@@ -1,7 +1,39 @@
 {
-  "last_synced": "2026-12-21T18:07:54.598517+00:00",
-  "total_jobs": 3360,
+  "last_synced": "2026-12-21T22:09:04.669242+00:00",
+  "total_jobs": 3362,
   "jobs": [
+    {
+      "id": "a090ac617d37",
+      "job_title": "BOB MD & CEO Recruitment 2026 – Apply Online",
+      "department": "Bank of Baroda",
+      "qualification": "01.12.2026",
+      "category": "Banking",
+      "last_date": "11.01.2027",
+      "post": "MD & CEO – Baroda Sun Technologies Limited",
+      "location": "Mumbai (tentative), with transfer liability anywhere in India",
+      "official_website": "",
+      "apply_link": "",
+      "pdf_link": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Advertisement-MDCEO-BSTL-21-21.pdf",
+      "source_url": "https://www.freejobalert.com/articles/bob-md-ceo-recruitment-2026-3092783",
+      "state_tag": "Maharashtra",
+      "scraped_at": "2026-12-21T22:09:03.531690+00:00"
+    },
+    {
+      "id": "18090f4e86f7",
+      "job_title": "IDBI Bank Internal Ombudsman, designated as Chief Customer Service Officer Recruitment 2026 – Apply Online",
+      "department": "IDBI Bank Ltd.",
+      "qualification": "",
+      "category": "Banking",
+      "last_date": "03 January 2027 (last date of receipt of application)",
+      "post": "Internal Ombudsman (IO), designated as Chief Customer Service Officer (CCSO)",
+      "location": "Maharashtra",
+      "official_website": "",
+      "apply_link": "",
+      "pdf_link": "https://www.idbi.bank.in/pdf/careers/Detailed-Advertisement-Internal-Ombudsman.pdf",
+      "source_url": "https://www.freejobalert.com/articles/idbi-bank-internal-ombudsman-io-designated-as-chief-recruitment-2026-3092777",
+      "state_tag": "Maharashtra",
+      "scraped_at": "2026-12-21T22:09:02.455061+00:00"
+    },
     {
       "id": "6c71732deff1",
       "job_title": "RRC Bhubaneswar Level-1 Provisional Panel 2026 Out - Download First & Second Part Panel PDF (CEN 08/2024)",
