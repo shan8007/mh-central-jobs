@@ -1,7 +1,39 @@
 {
-  "last_synced": "2026-12-24T15:52:05.651409+00:00",
-  "total_jobs": 3521,
+  "last_synced": "2026-12-24T20:04:01.815349+00:00",
+  "total_jobs": 3523,
   "jobs": [
+    {
+      "id": "40737467fa6a",
+      "job_title": "BOB Recruitment 2026 – Apply Online for 3 CISO, Head Large Corporate Relationships and More Posts",
+      "department": "Bank of Baroda (BOB), Mumbai, Maharashtra",
+      "qualification": "Group CISO: B.Tech/B.E. in CS/IT/Electronics/Cyber Security or equivalent, or MCA, or M.Tech/M.Sc. in those disciplines with 15 years' experience. Head – Large Corporate Relationships: MBA/PG Degree or Diploma in Management/Banking with 20 years' experience. Deputy Head IS Audit: Engineering graduate, post graduate or MCA in related field, CISA certification and 10 years' BFSI experience.",
+      "category": "Banking",
+      "last_date": "14 January 2027",
+      "post": "Group Chief Information Security Officer (Group CISO), Head – Large Corporate Relationships, Deputy Head IS Audit",
+      "location": "Maharashtra",
+      "official_website": "https://www.bankofbaroda.bank.in",
+      "apply_link": "https://www.bankofbaroda.bank.in/Career.htm",
+      "pdf_link": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Advertisement-24-26.pdf",
+      "source_url": "https://www.freejobalert.com/articles/bob-recruitment-2026-ciso-head-large-corporate-relationships-3094198",
+      "state_tag": "Maharashtra",
+      "scraped_at": "2026-12-24T20:04:00.742778+00:00"
+    },
+    {
+      "id": "a250fb749714",
+      "job_title": "BOB Recruitment 2026 – Apply Online for 2 Deputy Chief Financial Officer, Deputy Chief Risk Officer Posts",
+      "department": "Bank of Baroda",
+      "qualification": "",
+      "category": "Banking",
+      "last_date": "14.01.2027",
+      "post": "Deputy Chief Financial Officer (Dy. CFO); Deputy Chief Risk Officer (Dy. CRO)",
+      "location": "Mumbai (tentative); liable for transfer anywhere within India",
+      "official_website": "",
+      "apply_link": "",
+      "pdf_link": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Advertisement-Dy-CFO-Dy-CRO-24-25.pdf",
+      "source_url": "https://www.freejobalert.com/articles/bob-recruitment-2026-deputy-chief-financial-officer-3094200",
+      "state_tag": "Maharashtra",
+      "scraped_at": "2026-12-24T20:03:59.659517+00:00"
+    },
     {
       "id": "96c137f3d52a",
       "job_title": "NMDC Maintenance Assistant Recruitment 2026 - Apply Online from 5 January for 200 Posts",
