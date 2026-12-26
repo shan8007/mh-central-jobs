@@ -1,7 +1,23 @@
 {
-  "last_synced": "2026-12-26T15:09:08.190753+00:00",
-  "total_jobs": 3555,
+  "last_synced": "2026-12-26T18:58:26.124759+00:00",
+  "total_jobs": 3556,
   "jobs": [
+    {
+      "id": "672fa59870fe",
+      "job_title": "JKSSB Recruitment 2026 – Apply Online for 274 Sub-Inspector, Sub-Inspector Posts",
+      "department": "Jammu and Kashmir Services Selection Board (JKSSB)",
+      "qualification": "Bachelor's degree; specified BE/B.Tech streams for Telecommunication",
+      "category": "General",
+      "last_date": "20.02.2027",
+      "post": "Sub-Inspector; Sub-Inspector (Telecommunication)",
+      "location": "Jammu and Kashmir (UT cadre)",
+      "official_website": "https://www.jkssb.nic.in",
+      "apply_link": "https://www.jkssb.nic.in",
+      "pdf_link": "https://jkssb.nic.in/Pdf/Advertisement_Notification_14OF2026_26122026.pdf",
+      "source_url": "https://www.freejobalert.com/articles/jkssb-recruitment-2026-sub-inspector-sub-inspector-telecommunication-3094395",
+      "state_tag": "Maharashtra",
+      "scraped_at": "2026-12-26T18:58:25.037553+00:00"
+    },
     {
       "id": "2b450f5dd3fe",
       "job_title": "District Basic Education Officer Deoria Recruitment 2026 – Apply Offline for 23 Peon, PGT and More Posts",
