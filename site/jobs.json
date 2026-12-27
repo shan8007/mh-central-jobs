@@ -1,7 +1,39 @@
 {
-  "last_synced": "2026-12-26T18:58:26.124759+00:00",
-  "total_jobs": 3556,
+  "last_synced": "2026-12-27T09:09:59.436893+00:00",
+  "total_jobs": 3558,
   "jobs": [
+    {
+      "id": "6dff16553be0",
+      "job_title": "SVIMS Faculty Recruitment 2026 – Apply Offline for 76 Professor, Associate & Assistant Professor Posts",
+      "department": "Sri Venkateswara Institute of Medical Sciences, Tirupati (Tirumala Tirupati Devasthanams)",
+      "qualification": "",
+      "category": "Teaching",
+      "last_date": "20-01-2027, 05.00 PM",
+      "post": "Assistant Professor, Associate Professor, Professor",
+      "location": "Maharashtra",
+      "official_website": "",
+      "apply_link": "",
+      "pdf_link": "https://svimstpt.ap.nic.in/jobs_files/facultynoti-27122026.pdf",
+      "source_url": "https://www.freejobalert.com/articles/svims-recruitment-2026-assistant-professor-3094405",
+      "state_tag": "Maharashtra",
+      "scraped_at": "2026-12-27T09:09:58.367292+00:00"
+    },
+    {
+      "id": "62c6eaff0d6f",
+      "job_title": "MHC Recruitment 2026 – Apply Online for 143 Photocopier Operator, Junior Transcriptor and More Posts",
+      "department": "High Court of Madras",
+      "qualification": "From VIII Standard to Bachelor Degree, depending on the post",
+      "category": "Court/Legal",
+      "last_date": "27/01/2027",
+      "post": "Junior Transcriptor (Typist), Photocopier Operator (Xerox Operator), Transport Assistant / Chauffeur (Driver), Bearer",
+      "location": "Chennai, Madurai or Coimbatore establishments",
+      "official_website": "https://www.mhc.tn.gov.in",
+      "apply_link": "https://www.mhc.tn.gov.in",
+      "pdf_link": "https://www.mhc.tn.gov.in/recruitment/docs/NOTIFICATION%20for%20Junior%20Transcriptor,%20Bearer,%20Transport%20Assistant%20-2026.pdf",
+      "source_url": "https://www.freejobalert.com/articles/mhc-recruitment-2026-photocopier-operator-junior-transcriptor-3094403",
+      "state_tag": "Maharashtra",
+      "scraped_at": "2026-12-27T09:09:57.267126+00:00"
+    },
     {
       "id": "672fa59870fe",
       "job_title": "JKSSB Recruitment 2026 – Apply Online for 274 Sub-Inspector, Sub-Inspector Posts",
